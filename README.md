@@ -60,4 +60,4 @@ While building this project, I practiced:
 ---
 ## 👨‍💻 Author
 **Prashant Khare**
-If you like this project, don't forget to ⭐ the repository.
+If you like this project, don't forget to ⭐ the repository
